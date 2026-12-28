@@ -32,4 +32,4 @@ Create a Python virtual environment and install the indicative dependencies usin
 
 ## Credits
 
-Computer Vision semester project, HITEC University, Taxila. Group members: Fatiha Arshad and Ahmed Azizk (as listed in the original report). Repository maintainer: Fatiha Arshad.
+Computer Vision semester project, HITEC University, Taxila. Repository maintainer: Fatiha Arshad.
